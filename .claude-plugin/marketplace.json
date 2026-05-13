@@ -1,0 +1,18 @@
+{
+  "name": "traced-tdd-marketplace",
+  "description": "Traced TDD: tests follow the architecture's dependency graph; every failure traces to one owning layer",
+  "owner": {
+    "name": "lagz0ne"
+  },
+  "plugins": [
+    {
+      "name": "traced-tdd",
+      "description": "A TDD discipline where every test failure traces back to one owning layer. Each layer owns a typed error contract; trust compounds upward.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "lagz0ne"
+      }
+    }
+  ]
+}

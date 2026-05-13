@@ -1,0 +1,20 @@
+{
+  "name": "traced-tdd",
+  "description": "A TDD discipline where every test failure traces back to one owning layer. Tests follow the architecture's dependency graph; each layer owns a typed error contract; trust compounds upward.",
+  "version": "0.1.0",
+  "author": {
+    "name": "lagz0ne"
+  },
+  "homepage": "https://github.com/lagz0ne/traced-tdd",
+  "repository": "https://github.com/lagz0ne/traced-tdd",
+  "license": "MIT",
+  "keywords": [
+    "tdd",
+    "testing",
+    "test-strategy",
+    "error-handling",
+    "architecture",
+    "layered-architecture",
+    "skills"
+  ]
+}
